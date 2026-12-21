@@ -1,0 +1,7 @@
+*.exe
+*.bak
+*.png
+*.pdb
+codex-path.txt
+language.txt
+*.jsonl
